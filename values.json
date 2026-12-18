@@ -1,0 +1,185 @@
+{
+  "rows": [
+    {
+      "setup": "default [raw + R500-test + (1-b)=Biffi16 + z>0.05]",
+      "omega_m": "0.303",
+      "sigma8": "0.790",
+      "delta_s8": "+0.123",
+      "location": "mnras.tex line 389 (Table cosmo_res2)"
+    },
+    {
+      "setup": "default + WMAP9",
+      "omega_m": "0.297",
+      "sigma8": "0.822",
+      "delta_s8": "+0.148",
+      "location": "mnras.tex line 393 (Table cosmo_res2)"
+    },
+    {
+      "setup": "NFW Freeze (raw)",
+      "omega_m": "0.170",
+      "sigma8": "0.888",
+      "delta_s8": "--",
+      "location": "mnras.tex line 395 (Table cosmo_res2)"
+    },
+    {
+      "setup": "NFW All (raw-like)",
+      "omega_m": "0.216",
+      "sigma8": "1.085",
+      "delta_s8": "+0.249",
+      "location": "mnras.tex line 397 (Table cosmo_res2)"
+    },
+    {
+      "setup": "NFW Hudson (raw-like)",
+      "omega_m": "0.203",
+      "sigma8": "1.087",
+      "delta_s8": "+0.223",
+      "location": "mnras.tex line 399 (Table cosmo_res2)"
+    },
+    {
+      "setup": "kT extrapolate (raw-like)",
+      "omega_m": "0.175",
+      "sigma8": "1.003",
+      "delta_s8": "+0.097",
+      "location": "mnras.tex line 401 (Table cosmo_res2)"
+    },
+    {
+      "setup": "XMM-Newton (kT extr.)",
+      "omega_m": "0.167",
+      "sigma8": "0.853",
+      "delta_s8": "-0.039",
+      "location": "mnras.tex line 403 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + z>0.05",
+      "omega_m": "0.200",
+      "sigma8": "0.889",
+      "delta_s8": "+0.056",
+      "location": "mnras.tex line 405 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + z<0.05",
+      "omega_m": "0.150",
+      "sigma8": "0.914",
+      "delta_s8": "-0.025",
+      "location": "mnras.tex line 407 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + 25% Groups",
+      "omega_m": "0.223",
+      "sigma8": "0.820",
+      "delta_s8": "+0.039",
+      "location": "mnras.tex line 409 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + 50% Groups",
+      "omega_m": "0.198",
+      "sigma8": "0.854",
+      "delta_s8": "+0.024",
+      "location": "mnras.tex line 411 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + 80% Groups",
+      "omega_m": "0.178",
+      "sigma8": "0.884",
+      "delta_s8": "+0.012",
+      "location": "mnras.tex line 413 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + Broken Powerlaw",
+      "omega_m": "0.141",
+      "sigma8": "0.988",
+      "delta_s8": "+0.009",
+      "location": "mnras.tex line 415 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + (1-b) = [0.7,1]",
+      "omega_m": "0.174",
+      "sigma8": "0.938",
+      "delta_s8": "+0.046",
+      "location": "mnras.tex line 417 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + (1-b) = 0.8",
+      "omega_m": "0.177",
+      "sigma8": "0.950",
+      "delta_s8": "+0.059",
+      "location": "mnras.tex line 419 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + z>0.05 + (1-b)=[0.7,1] + WMAP9",
+      "omega_m": "0.280",
+      "sigma8": "0.822",
+      "delta_s8": "+0.124",
+      "location": "mnras.tex line 421 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + undisturbed",
+      "omega_m": "0.213",
+      "sigma8": "0.784",
+      "delta_s8": "-0.012",
+      "location": "mnras.tex line 425 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + undisturbed + (1-b) = 0.8",
+      "omega_m": "0.224",
+      "sigma8": "0.828",
+      "delta_s8": "+0.045",
+      "location": "mnras.tex line 427 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + undisturbed + (1-b)=[0.7,1] + WMAP9",
+      "omega_m": "0.271",
+      "sigma8": "0.816",
+      "delta_s8": "+0.106",
+      "location": "mnras.tex line 429 (Table cosmo_res2)"
+    },
+    {
+      "setup": "Planck SZ Masses",
+      "omega_m": "0.234",
+      "sigma8": "0.790",
+      "delta_s8": "+0.028",
+      "location": "mnras.tex line 433 (Table cosmo_res2)"
+    },
+    {
+      "setup": "Dynamical Masses",
+      "omega_m": "0.171",
+      "sigma8": "0.944",
+      "delta_s8": "+0.050",
+      "location": "mnras.tex line 435 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + Bocquet DM",
+      "omega_m": "0.163",
+      "sigma8": "0.857",
+      "delta_s8": "-0.038",
+      "location": "mnras.tex line 437 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + Bocquet Hydro",
+      "omega_m": "0.171",
+      "sigma8": "0.845",
+      "delta_s8": "-0.031",
+      "location": "mnras.tex line 439 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + sum m_nu = 0.5 eV",
+      "omega_m": "0.187",
+      "sigma8": "0.850",
+      "delta_s8": "+0.002",
+      "location": "mnras.tex line 441 (Table cosmo_res2)"
+    },
+    {
+      "setup": "raw + sum m_nu = 1.0 eV",
+      "omega_m": "0.215",
+      "sigma8": "0.794",
+      "delta_s8": "+0.003",
+      "location": "mnras.tex line 443 (Table cosmo_res2)"
+    }
+  ],
+  "outside": [
+    "XMM-Newton (kT extr.)",
+    "Dynamical Masses"
+  ],
+  "journal_text": "0.09",
+  "journal_table": "0.009"
+}

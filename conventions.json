@@ -1,0 +1,12 @@
+{
+ "_about": "Convention sheet for arXiv:1705.05843v2, committed at V1 before any computation.",
+ "s8": "S_8 = sigma_8 * sqrt(Omega_m / 0.3) (paper line 359), evaluated on printed central values (plug-in).",
+ "delta_s8": "Delta S_8 = S_8(setup) - S_8(raw), raw = 'NFW Freeze (raw)' row.",
+ "plug_in_tolerance": 0.005,
+ "_tolerance_note": "The paper's Delta S_8 is presumably derived from chains (median or mean of S_8), while A can only plug printed central values into S_8. The plug-in bias is of order S_8 sigma(Omega_m)^2 / (8 Omega_m^2) ~ 0.001-0.003 for the raw-like rows; 0.005 also covers the third-decimal rounding of both rows. Rows outside the band are reported, not adjudicated.",
+ "sign_rule": "For |printed Delta S_8| >= 0.010 the plug-in sign must agree.",
+ "rounding": "decimal half-up to the printed decimals.",
+ "percent_readings": {"P1_relative_to_larger": "change / value with the cut (or the default)", "P2_relative_to_smaller": "change / value without the cut (or the WMAP9 case)", "primary": "P1_relative_to_larger"},
+ "sigma_width": "symmetrised 68.3 % half-width = mean of upper and lower error",
+ "approximate_wording": "'about'/'~' statements: reported with the computed value; flagged only if the computed value differs from the printed one by more than half of the printed value (S0 wording note)."
+}

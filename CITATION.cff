@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 1705.05843v2"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-1705-05843
+references:
+  - type: article
+    title: "HICOSMO - cosmology with a complete sample of galaxy clusters - II. Cosmological results"
+    authors:
+      - name: "G. Schellenberger"
+      - name: "T. H. Reiprich"
+    doi: 10.1093/mnras/stx1583
+    url: https://arxiv.org/abs/1705.05843v2
